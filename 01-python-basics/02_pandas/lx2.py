@@ -33,17 +33,4 @@ orders = pd.DataFrame({
     "city": ["南京", "上海", "北京"],
 })
 
-# 支付表（注意：O2 有两笔支付记录，O3 还没支付）
-payments = pd.DataFrame({
-    "order_id": ["O1", "O2", "O2"],
-    "pay_amount": [100, 200, 50],
-})
 
-# 左连接（对应 SQL 的 LEFT JOIN）
-merged = pd.merge(
-    orders,
-    payments,
-    on="order_id",
-    how="left",
-)
-print(merged)
