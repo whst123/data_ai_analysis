@@ -25,7 +25,7 @@ summary = (
     )
     .sort_values(by="total_amount", ascending=False)
 )
-print(summary)
+
 
 
 
