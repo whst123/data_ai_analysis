@@ -27,10 +27,6 @@ summary = (
 )
 print(summary)
 
-# 订单表
-orders = pd.DataFrame({
-    "order_id": ["O1", "O2", "O3"],
-    "city": ["南京", "上海", "北京"],
-})
+
 
 
